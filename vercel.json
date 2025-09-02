@@ -11,10 +11,5 @@
       "src": "/(.*)",
       "dest": "/index.js"
     }
-  ],
-  "env": {
-    "DB_USER": "@db_user",
-    "DB_PASS": "@db_pass",
-    "ACCESS_TOKEN_SECRET": "@access_token_secret"
-  }
+  ]
 }
